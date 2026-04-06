@@ -1,0 +1,42 @@
+export const INITIAL_TRANSACTIONS = [
+  { id: 1,  date: "2024-06-01", description: "Salary",           category: "Income",        type: "income",  amount: 85000 },
+  { id: 2,  date: "2024-06-02", description: "Rent",             category: "Housing",       type: "expense", amount: 22000 },
+  { id: 3,  date: "2024-06-03", description: "Grocery Store",    category: "Food",          type: "expense", amount: 3200  },
+  { id: 4,  date: "2024-06-05", description: "Netflix",          category: "Entertainment", type: "expense", amount: 649   },
+  { id: 5,  date: "2024-06-07", description: "Freelance Work",   category: "Income",        type: "income",  amount: 18000 },
+  { id: 6,  date: "2024-06-08", description: "Electricity Bill", category: "Utilities",     type: "expense", amount: 1800  },
+  { id: 7,  date: "2024-06-10", description: "Restaurant",       category: "Food",          type: "expense", amount: 1450  },
+  { id: 8,  date: "2024-06-12", description: "Uber",             category: "Transport",     type: "expense", amount: 520   },
+  { id: 9,  date: "2024-06-14", description: "Online Course",    category: "Education",     type: "expense", amount: 2999  },
+  { id: 10, date: "2024-06-15", description: "Interest Credit",  category: "Income",        type: "income",  amount: 1200  },
+  { id: 11, date: "2024-06-17", description: "Pharmacy",         category: "Health",        type: "expense", amount: 890   },
+  { id: 12, date: "2024-06-19", description: "Spotify",          category: "Entertainment", type: "expense", amount: 119   },
+  { id: 13, date: "2024-06-20", description: "Gym Membership",   category: "Health",        type: "expense", amount: 1500  },
+  { id: 14, date: "2024-06-22", description: "Clothing",         category: "Shopping",      type: "expense", amount: 4200  },
+  { id: 15, date: "2024-06-25", description: "Dividend",         category: "Income",        type: "income",  amount: 3400  },
+  { id: 16, date: "2024-06-27", description: "Internet Bill",    category: "Utilities",     type: "expense", amount: 999   },
+  { id: 17, date: "2024-06-28", description: "Petrol",           category: "Transport",     type: "expense", amount: 2100  },
+  { id: 18, date: "2024-06-29", description: "Books",            category: "Education",     type: "expense", amount: 780   },
+  { id: 19, date: "2024-05-01", description: "Salary",           category: "Income",        type: "income",  amount: 85000 },
+  { id: 20, date: "2024-05-03", description: "Rent",             category: "Housing",       type: "expense", amount: 22000 },
+  { id: 21, date: "2024-05-06", description: "Grocery Store",    category: "Food",          type: "expense", amount: 2900  },
+  { id: 22, date: "2024-05-10", description: "Movie Tickets",    category: "Entertainment", type: "expense", amount: 800   },
+  { id: 23, date: "2024-05-15", description: "Freelance Work",   category: "Income",        type: "income",  amount: 12000 },
+  { id: 24, date: "2024-05-20", description: "Electricity Bill", category: "Utilities",     type: "expense", amount: 1650  },
+  { id: 25, date: "2024-05-25", description: "Restaurant",       category: "Food",          type: "expense", amount: 2200  },
+];
+
+export const CATEGORY_COLORS = {
+  Housing:       "#6366f1",
+  Food:          "#f59e0b",
+  Entertainment: "#ec4899",
+  Utilities:     "#14b8a6",
+  Transport:     "#3b82f6",
+  Education:     "#8b5cf6",
+  Health:        "#10b981",
+  Shopping:      "#f97316",
+  Income:        "#22c55e",
+  Other:         "#94a3b8",
+};
+
+export const EXPENSE_CATEGORIES = Object.keys(CATEGORY_COLORS).filter(c => c !== "Income");
